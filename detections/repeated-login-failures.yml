@@ -1,0 +1,9 @@
+title: Repeated Login Failures in Lab Telemetry
+status: experimental
+logsource:
+  category: authentication
+  product: lab
+condition: three_or_more_failures_from_same_source
+falsepositives:
+  - User forgot a password
+level: medium
